@@ -8,7 +8,10 @@ Thanks to the wonderful work other have done to develop Binder it is also possib
 
 ## Introduction 
 
-
+| Notebook      | Description |
+| ----------- | ----------- |
+| Header      | Title       |
+| Paragraph   | Text        |
 
 ## Filtering 
 
