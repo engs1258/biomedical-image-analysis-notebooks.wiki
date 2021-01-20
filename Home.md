@@ -12,14 +12,14 @@ Thanks to the wonderful work other have done to develop Binder it is also possib
 
 | Notebook      | Description |
 | ----------- | ----------- |
-| biomedia_intro_00_read_image      | Some basic code to read and display an image       |
-| biomedia_intro_01_dicom      | Code to read a basic DICOM image        |
-| biomedia_intro_00_image_contrast      | A demo on who to optimise image contrast        |
-| biomedia_intro_00_threshold      | Convert an image to a binary image - and figure out where this can fail.        |
-| biomedia_intro_00_erosion      | Example of the morphological erosion filter        |
-| biomedia_intro_00_dilation      | Example of the morphological dilation filter        |
-| biomedia_intro_00_opening      | Example of the morphological opening filter        |
-| biomedia_intro_00_closing      | Example of the morphological closing filter        |
+| [biomedia_intro_00_read_image](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_intro_00_read_image.html)      | Some basic code to read and display an image       |
+| [biomedia_intro_01_dicom](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_intro_01_dicom.html)      | Code to read a basic DICOM image        |
+| [biomedia_intro_00_image_contrast](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_intro_02_image_contrast.html)      | A demo on who to optimise image contrast        |
+| [biomedia_intro_00_threshold](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_intro_03_threshold.html)      | Convert an image to a binary image - and figure out where this can fail.        |
+| [biomedia_intro_00_erosion](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_intro_04_erosion.html)      | Example of the morphological erosion filter        |
+| [biomedia_intro_00_dilation](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_intro_05_dilation.html)      | Example of the morphological dilation filter        |
+| [biomedia_intro_00_opening](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_intro_06_opening.html)      | Example of the morphological opening filter        |
+| [biomedia_intro_00_closing](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_intro_07_closing.html)      | Example of the morphological closing filter        |
 
 
 
