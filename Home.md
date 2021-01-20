@@ -10,8 +10,12 @@ Thanks to the wonderful work other have done to develop Binder it is also possib
 
 | Notebook      | Description |
 | ----------- | ----------- |
-| Header      | Title       |
-| Paragraph   | Text        |
+| biomedia_intro_00_read_image      | Some basic code to read and display an image       |
+| biomedia_intro_01_dicom      | Code to read a basic DICOM image        |
+| biomedia_intro_00_image_contrast      | A demo on who to optimise image contrast        |
+| biomedia_intro_00_threshold      | Convert an image to a binary image - and figure out where this can fail.        |
+| biomedia_intro_00_read_image      | Code to read a basic DICOM image        |
+| biomedia_intro_00_read_image      | Code to read a basic DICOM image        |
 
 ## Filtering 
 
