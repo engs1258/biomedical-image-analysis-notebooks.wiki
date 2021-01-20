@@ -1,6 +1,8 @@
 # Biomedical Image Analysis Notebooks
 
-This repository contains a collection of Jupiter notebooks that illustrate various core image analysis algorithms. These were developed as part of different lecture courses I have given. 
+This repository contains a collection of Phyton Jupiter notebooks that illustrate various core image analysis algorithms. These were developed as part of different lecture courses I have given. These notebooks are groups into sections that are listed below. 
+
+This is work in progress and all the acknowledgements still need to be included. Of course none of this would have been possible without the [scikit-image](https://scikit-image.org/) libraries. Many of the examples here are just adopted from their documentation.   
 
 Thanks to the wonderful work other have done to develop Binder it is also possible to view an interactive version of these notebooks: 
 
@@ -14,10 +16,15 @@ Thanks to the wonderful work other have done to develop Binder it is also possib
 | biomedia_intro_01_dicom      | Code to read a basic DICOM image        |
 | biomedia_intro_00_image_contrast      | A demo on who to optimise image contrast        |
 | biomedia_intro_00_threshold      | Convert an image to a binary image - and figure out where this can fail.        |
-| biomedia_intro_00_read_image      | Code to read a basic DICOM image        |
-| biomedia_intro_00_read_image      | Code to read a basic DICOM image        |
+| biomedia_intro_00_erosion      | Example of the morphological erosion filter        |
+| biomedia_intro_00_dilation      | Example of the morphological dilation filter        |
+| biomedia_intro_00_opening      | Example of the morphological opening filter        |
+| biomedia_intro_00_closing      | Example of the morphological closing filter        |
+
+
 
 ## Filtering 
+
 
 
 
