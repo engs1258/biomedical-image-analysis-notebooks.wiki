@@ -35,3 +35,14 @@ Thanks to the wonderful work other have done to develop Binder it is also possib
 | [biomedia_filter_05_laplace_pyramid](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filter_05_laplace_pyramid.html)      | Use the Laplacian pyramid to generate a multi-scale representation |
 
 ## Feature Extraction 
+
+| Notebook      | Description |
+| ----------- | ----------- |
+| [biomedia_features_00_sobel](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_features_00_sobel.html)      | Use a Sobel operator for detecting edges | 
+| [biomedia_features_01_canny](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_features_01_canny.html)      | Use the Canny edge detector |
+| [biomedia_features_02_blobs](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_features_02_blobs.html)      | Detecting blobs with a Mexican hat filter |
+| [biomedia_features_03_vessel_enhance](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_features_03_vessel_enhance.html)      | Comparison of different vessel enhancement filters |
+| [biomedia_features_04_skeleton](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_featues_04_skeleton.html)      | Extracting the skeleton from a binary image |
+| [biomedia_features_05_GLCM](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_features_05_GLCM.html)      | 
+Gray value co-occurrence matrix as a feature descriptor|
+| [biomedia_features_06_feature_pionts](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_features_05_feature_points.html)      | Illustration for generating and matching key points |
