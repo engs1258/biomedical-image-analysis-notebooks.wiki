@@ -8,7 +8,7 @@ Thanks to the wonderful work other have done to develop Binder it is also possib
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/engs1258/biomedical-image-analysis-notebooks/HEAD)
 
-Alternatively, you can also use [Google Colab](https://colab.research.google.com) to run these scripts. Use the following command to clone the GitHub repository 
+Alternatively, you can also use [Google Colab](https://colab.research.google.com) to run these scripts. Open a new file I Colab and copy following command to clone the GitHub repository 
 
 `!git clone https://github.com/engs1258/biomedical-image-analysis-notebooks/`
 
