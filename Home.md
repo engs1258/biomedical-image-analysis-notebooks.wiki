@@ -31,12 +31,12 @@ Alternatively, you can also use [Google Colab](https://colab.research.google.com
 
 | Notebook      | Description |
 | ----------- | ----------- |
-| [biomedia_filter_00_fft](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filter_00_fft.html)      | Calculate magnitude and phase of Fourier transform | 
-| [biomedia_filter_01_gaussian](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filter_01_gassian.html)      | Filter image with Gaussian |
-| [biomedia_filter_02_median](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filter_02_median.html)      | Filter image with Median |
-| [biomedia_filter_03_gradient](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filter_03_gradient.html)      | Calculate partial derivatives and gradients in images |
-| [biomedia_filter_04_gaussian_pyramid](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filter_04_gaussian_pyramid.html)      | Use the Gaussian pyramid to generate a multi-scale representation |
-| [biomedia_filter_05_laplace_pyramid](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filter_05_laplace_pyramid.html)      | Use the Laplacian pyramid to generate a multi-scale representation |
+| [biomedia_filters_00_fft](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filters_00_fft.html)      | Calculate magnitude and phase of Fourier transform | 
+| [biomedia_filters_01_gaussian](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filters_01_gassian.html)      | Filter image with Gaussian |
+| [biomedia_filters_02_median](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filters_02_median.html)      | Filter image with Median |
+| [biomedia_filters_03_gradient](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filters_03_gradient.html)      | Calculate partial derivatives and gradients in images |
+| [biomedia_filters_04_gaussian_pyramid](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filters_04_gaussian_pyramid.html)      | Use the Gaussian pyramid to generate a multi-scale representation |
+| [biomedia_filters_05_laplace_pyramid](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filters_05_laplace_pyramid.html)      | Use the Laplacian pyramid to generate a multi-scale representation |
 
 ## Feature Extraction 
 
