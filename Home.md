@@ -12,7 +12,9 @@ Alternatively, you can also use [Google Colab](https://colab.research.google.com
 
 `!git clone https://github.com/engs1258/biomedical-image-analysis-notebooks/`
 
+Once you click not the orange folder icon on the left you see all the files in your local drive.
 
+![Google Colab Setup](https://github.com/engs1258/biomedical-image-analysis-notebooks/blob/master/docs/google-colab-setup.png?raw=true)
 
  
 
