@@ -14,7 +14,6 @@ Alternatively, you can also use [Google Colab](https://colab.research.google.com
 
 ## Introduction 
 
-Github link for Google Colab: https://github.com/engs1258/biomedical-image-analysis-notebooks/tree/master/biomedia-notebooks-0-intro
 
 | Notebook      | Description |
 | ----------- | ----------- |
