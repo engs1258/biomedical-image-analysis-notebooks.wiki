@@ -14,6 +14,8 @@ Alternatively, you can also use [Google Colab](https://colab.research.google.com
 
 ## Introduction 
 
+Github link for Google Colab: https://github.com/engs1258/biomedical-image-analysis-notebooks/tree/master/biomedia-notebooks-0-intro
+
 | Notebook      | Description |
 | ----------- | ----------- |
 | [biomedia_intro_00_read_image](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_intro_00_read_image.html)      | Some basic code to read and display an image       |
