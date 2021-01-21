@@ -32,11 +32,11 @@ Alternatively, you can also use [Google Colab](https://colab.research.google.com
 | Notebook      | Description |
 | ----------- | ----------- |
 | [biomedia_filters_00_fft](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filters_00_fft.html)      | Calculate magnitude and phase of Fourier transform | 
-| [biomedia_filters_01_gaussian](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filters_01_gassian.html)      | Filter image with Gaussian |
+| [biomedia_filters_01_gaussian](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filters_01_gaussian.html)      | Filter image with Gaussian |
 | [biomedia_filters_02_median](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filters_02_median.html)      | Filter image with Median |
 | [biomedia_filters_03_gradient](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filters_03_gradient.html)      | Calculate partial derivatives and gradients in images |
 | [biomedia_filters_04_gaussian_pyramid](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filters_04_gaussian_pyramid.html)      | Use the Gaussian pyramid to generate a multi-scale representation |
-| [biomedia_filters_05_laplace_pyramid](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filters_05_laplace_pyramid.html)      | Use the Laplacian pyramid to generate a multi-scale representation |
+| [biomedia_filters_05_laplacian_pyramid](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filters_05_laplacian_pyramid.html)      | Use the Laplacian pyramid to generate a multi-scale representation |
 
 ## Feature Extraction 
 
@@ -48,4 +48,4 @@ Alternatively, you can also use [Google Colab](https://colab.research.google.com
 | [biomedia_features_03_vessel_enhance](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_features_03_vessel_enhance.html)      | Comparison of different vessel enhancement filters |
 | [biomedia_features_04_skeleton](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_featues_04_skeleton.html)      | Extracting the skeleton from a binary image |
 | [biomedia_features_05_GLCM](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_features_05_GLCM.html) | Gray value co-occurrence matrix as a feature descriptor|
-| [biomedia_features_06_feature_pionts](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_features_05_feature_points.html)      | Illustration for generating and matching key points |
+| [biomedia_features_06_feature_points](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_features_05_feature_points.html)      | Illustration for generating and matching key points |
