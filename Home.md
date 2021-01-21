@@ -27,11 +27,11 @@ Thanks to the wonderful work other have done to develop Binder it is also possib
 
 | Notebook      | Description |
 | ----------- | ----------- |
-| [biomedia_filter_00_fft](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filter_00_fft.html)      | 
-| [biomedia_filter_01_gaussian](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filter_01_gassian.html)      | 
-| [biomedia_filter_02_median](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filter_02_median.html)      | 
-| [biomedia_filter_03_gradient](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filter_03_gradient.html)      | 
-| [biomedia_filter_04_gaussian_pyramid](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filter_04_gaussian_pyramid.html)      | 
-| [biomedia_filter_05_laplace_pyramid](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filter_05_laplace_pyramid.html)      | 
+| [biomedia_filter_00_fft](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filter_00_fft.html)      | Calculate magnitude and phase of Fourier transform | 
+| [biomedia_filter_01_gaussian](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filter_01_gassian.html)      | Filter image with Gaussian |
+| [biomedia_filter_02_median](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filter_02_median.html)      | Filter image with Median |
+| [biomedia_filter_03_gradient](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filter_03_gradient.html)      | Calculate partial derivatives and gradients in images |
+| [biomedia_filter_04_gaussian_pyramid](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filter_04_gaussian_pyramid.html)      | Use the Gaussian pyramid to generate a multi-scale representation |
+| [biomedia_filter_05_laplace_pyramid](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_filter_05_laplace_pyramid.html)      | Use the Laplacian pyramid to generate a multi-scale representation |
 
 ## Feature Extraction 
