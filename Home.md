@@ -8,6 +8,10 @@ Thanks to the wonderful work other have done to develop Binder it is also possib
 
 [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/engs1258/biomedical-image-analysis-notebooks/HEAD)
 
+Alternatively, you can also use [Google Colab](https://colab.research.google.com) to run these scripts. In the menu File can you choose the option Upload Notebook and upload them directly from GitHub. 
+
+ 
+
 ## Introduction 
 
 | Notebook      | Description |
