@@ -62,11 +62,11 @@ Once you click not the orange folder icon on the left you see all the files in y
 
 | Notebook      | Description |
 | ----------- | ----------- |
-| [biomedia_seg_00_label_image](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_00_label_image.html)      | Use a Sobel operator for detecting edges | 
-| [biomedia_seg_01_otsu](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_01_otsu.html)      | Use the Canny edge detector |
-| [biomedia_seg_02_connected_comp](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_02_connected_comp.html)      | Detecting blobs with a Mexican hat filter |
-| [biomedia_seg_03_watershed](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_03_watershed.html)      | Comparison of different vessel enhancement filters |
-| [biomedia_seg_04_kmeans](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_04_kmeans.html)      | Extracting the skeleton from a binary image |
-| [biomedia_seg_05_superpixels](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_05_superpixels.html) | Gray value co-occurrence matrix as a feature descriptor|
-| [biomedia_seg_06_normalised_cuts](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_06_normalised_cuts.html)      | Illustration for generating and matching key points |
+| [biomedia_seg_00_label_image](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_00_label_image.html)      | Extracting labelled components from an segmented image | 
+| [biomedia_seg_01_otsu](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_01_otsu.html)      | Otsu for global thresholding |
+| [biomedia_seg_02_connected_comp](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_02_connected_comp.html)      | Connected components applied to binary image |
+| [biomedia_seg_03_watershed](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_03_watershed.html)      | Watershed segmentation |
+| [biomedia_seg_04_kmeans](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_04_kmeans.html)      | K-means applied to image segmentation |
+| [biomedia_seg_05_superpixels](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_05_superpixels.html) | SLIC super pixels applied to a histology image|
+| [biomedia_seg_06_normalised_cuts](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_06_normalised_cuts.html)      | Using superpixels and normalised cut for image segmentation |
 
