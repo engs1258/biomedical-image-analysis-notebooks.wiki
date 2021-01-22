@@ -10,3 +10,11 @@ CT scan of Lyuba, a baby mammoth found in Siberia. You can read more about her s
 
 
 [[https://github.com/engs1258/biomedical-image-analysis-notebooks/blob/master/images/Lyuba-CT_350.jpg|alt=Lyuba-CT_350]]
+
+
+#### 002002-3608-channel-[1|2|3]
+
+
+[[https://github.com/engs1258/biomedical-image-analysis-notebooks/blob/master/images/002002-3608-channel-0.tif|alt=002002-3608-channel-0.tif]]
+[[https://github.com/engs1258/biomedical-image-analysis-notebooks/blob/master/images/002002-3608-channel-1.tif|alt=002002-3608-channel-1.tif]]
+[[https://github.com/engs1258/biomedical-image-analysis-notebooks/blob/master/images/002002-3608-channel-2.tif|alt=002002-3608-channel-2.tif]]
