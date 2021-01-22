@@ -16,8 +16,7 @@ Once you click not the orange folder icon on the left you see all the files in y
 
 ![Google Colab Setup](https://github.com/engs1258/biomedical-image-analysis-notebooks/blob/master/docs/google-colab-setup.png?raw=true)
 
-
- 
+[Image data]
 
 ## Introduction 
 
