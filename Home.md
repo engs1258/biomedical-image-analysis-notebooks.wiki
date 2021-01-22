@@ -56,3 +56,17 @@ Once you click not the orange folder icon on the left you see all the files in y
 | [biomedia_features_04_skeleton](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_features_04_skeleton.html)      | Extracting the skeleton from a binary image |
 | [biomedia_features_05_GLCM](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_features_05_GLCM.html) | Gray value co-occurrence matrix as a feature descriptor|
 | [biomedia_features_06_feature_points](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_features_06_feature_points.html)      | Illustration for generating and matching key points |
+
+
+## Segmentation 
+
+| Notebook      | Description |
+| ----------- | ----------- |
+| [biomedia_seg_00_label_image](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_00_label_image.html)      | Use a Sobel operator for detecting edges | 
+| [biomedia_seg_01_otsu](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_01_otsu.html)      | Use the Canny edge detector |
+| [biomedia_seg_02_connected_comp](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_02_connected_comp.html)      | Detecting blobs with a Mexican hat filter |
+| [biomedia_seg_03_watershed](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_03_watershed.html)      | Comparison of different vessel enhancement filters |
+| [biomedia_seg_04_kmeans](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_04_kmeans.html)      | Extracting the skeleton from a binary image |
+| [biomedia_seg_05_superpixels](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_05_superpixels.html) | Gray value co-occurrence matrix as a feature descriptor|
+| [biomedia_seg_06_normalised_cuts](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_features_06_normalised_cuts.html)      | Illustration for generating and matching key points |
+
