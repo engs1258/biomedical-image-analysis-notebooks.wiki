@@ -67,6 +67,6 @@ Once you click not the orange folder icon on the left you see all the files in y
 | [biomedia_seg_02_connected_comp](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_02_connected_comp.html)      | Detecting blobs with a Mexican hat filter |
 | [biomedia_seg_03_watershed](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_03_watershed.html)      | Comparison of different vessel enhancement filters |
 | [biomedia_seg_04_kmeans](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_04_kmeans.html)      | Extracting the skeleton from a binary image |
-| [biomedia_seg_05_superpixels](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_04_kmeans.html) | Gray value co-occurrence matrix as a feature descriptor|
+| [biomedia_seg_05_superpixels](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_05_superpixels.html) | Gray value co-occurrence matrix as a feature descriptor|
 | [biomedia_seg_06_normalised_cuts](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_06_normalised_cuts.html)      | Illustration for generating and matching key points |
 
