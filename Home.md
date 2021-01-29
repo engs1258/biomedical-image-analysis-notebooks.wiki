@@ -70,3 +70,15 @@ Once you click not the orange folder icon on the left you see all the files in y
 | [biomedia_seg_05_superpixels](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_05_superpixels.html) | SLIC super pixels applied to a histology image|
 | [biomedia_seg_06_normalised_cuts](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_seg_06_normalised_cuts.html)      | Using superpixels and normalised cut for image segmentation |
 
+
+
+## Classification 
+
+| Notebook      | Description |
+| ----------- | ----------- |
+| [biomedia_classification_00_feature_extraction_test](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_classification_00_feature_extraction_test.html)      | Test feature extraction method on a subset of images | 
+| [biomedia_classification_01_generate_features](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_classification_01_generate_features.html)      | Calculate features for the entire dataset |
+| [biomedia_classification_02_pca](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_classification_02_pca.html)      | Using PCA to visualise the data set |
+| [biomedia_classification_03_gaussian_mixture](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_classification_03_gaussian_mixture.html)      | Classifier based on Gaussian mixture model |
+| [biomedia_classification_04_logistic_regression](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_classification_04_logistic_regression.html)      | Classifier based on logistic regression |
+| [biomedia_classification_05_svm](https://engs1258.github.io/biomedical-image-analysis-notebooks/biomedia_classification_05_svm.html) |Support vector machine classifier predicting class labels|
